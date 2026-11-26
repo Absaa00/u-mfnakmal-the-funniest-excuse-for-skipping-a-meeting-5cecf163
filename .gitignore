@@ -1,0 +1,13 @@
+# Skip-meeting excuse entry: ignore local Python junk and grader scratch.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Local run artefacts (the grader writes to /output, never into this repo).
+/output/
+entry-local.txt
+run-*.log
+# Editor and OS leftovers from this one-line build.
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
